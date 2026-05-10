@@ -231,7 +231,7 @@ Foi possível identificar contas vulneráveis utilizando senha fraca.
 
 # 📚 Aprendizados
 
-Durante este desafio foi possível compreender:
+Durante este desafio consegui compreender:
 
 - Como ataques de força bruta funcionam
 - A importância da enumeração
@@ -255,25 +255,6 @@ Além disso, o projeto ajudou no desenvolvimento da documentação técnica e or
 
 ---
 
-# 📸 Evidências
-
-Adicionar capturas de tela em:
-
-```txt
-/images
-```
-
-Sugestões:
-
-- Configuração da rede
-- Scan do Nmap
-- Execução do Medusa
-- Login FTP
-- Enumeração SMB
-- DVWA
-
----
-
 # ⚠️ Aviso Ético
 
 Este projeto possui finalidade exclusivamente educacional.
@@ -284,7 +265,7 @@ Nunca execute testes de força bruta contra sistemas sem autorização.
 
 ---
 
-# 👨‍💻 Autor
+# 👨‍💻 Gabriel
 
 Projeto desenvolvido para fins de estudo em Cibersegurança e Segurança Ofensiva.
 
